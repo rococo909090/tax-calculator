@@ -1,0 +1,36 @@
+.active{
+  background-color: #5a1ce1;
+  color: white;
+}
+
+.muted{
+  background-color: #7b7878;
+  color: #000000;
+}
+
+.card{
+  background-color: #f8f8f8;
+  border-radius: 5px;
+  padding: 20px;
+  margin: 10px;
+}
+
+.tax_rates_table_headings{
+  display: flex;
+  font-weight: bold;
+  justify-content: space-between;
+}
+
+.tax_table_row{
+  display: flex;
+  padding: 5px 0;
+  justify-content: space-between;
+}
+
+.selected-year-display{
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  font-size: 18px;
+  font-weight: bold;
+}
